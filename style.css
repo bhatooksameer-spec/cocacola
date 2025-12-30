@@ -1,0 +1,148 @@
+*{
+    margin: 0px;
+    padding: 0%;
+}
+.navbar-nav{
+    justify-content: space-evenly;
+    width: 90%;  
+}
+.navbar-nav a:hover{
+    background-color: black;
+    color: white;
+}
+.navbar-brand{
+    margin-left: 10%;
+}
+.container-fluid{
+    height: 70px;
+    margin-top: -8px;
+    background: linear-gradient(to right,rgb(255, 94, 0),rgb(0, 195, 255));
+}
+.carousel-slide{
+    width: 80%;
+    /* height: 900px; */
+    padding: 5%;
+    background-color: rgb(127, 255, 155);
+}
+.carousel-item{
+    background: linear-gradient(to right,rgb(255, 94, 0),rgb(0, 195, 255));
+    height: 90vh;
+}
+.carousel-item img{
+    object-fit: cover;
+    /* height: 550px; */
+    /* position: absolute;     */
+}
+.heading{
+    width: 100%;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    background: linear-gradient(to right,rgb(255, 94, 0),rgb(0, 195, 255));  
+    flex-wrap: wrap;
+    text-align: center;
+    padding: 10px;
+}
+.card-group , .card{
+    background: linear-gradient(to right,rgb(255, 94, 0),rgb(0, 195, 255));  
+}
+.card-group{
+    width: 80%;
+    justify-content: space-between;
+    margin: auto;
+    margin-top: 2%;
+}
+.card{
+    width: 40%;
+    border: none;
+    justify-content: space-between;
+
+}
+
+
+
+
+    .card-container {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      gap: 1rem;
+      padding: 1rem;
+    }
+
+    .card-container::-webkit-scrollbar {
+      height: 8px;
+    }
+
+    .card-container::-webkit-scrollbar-thumb {
+      background: #888;
+      border-radius: 4px;
+    }
+
+    .card-container::-webkit-scrollbar-thumb:hover {
+      background: #555;
+    }
+
+    .card {
+      flex: 0 0 auto;
+      width: 300px;
+      scroll-snap-align: start;
+    }
+
+    .card img {
+      height: 180px;
+      object-fit: cover;
+    }
+    .cardt{
+        display: flex;
+        flex-wrap: wrap;
+        width: 75%;
+        margin: auto;
+        gap: 50px;
+        padding: 30px;
+        align-items: center;
+        margin-top: 5%;
+    }
+    .cardt img{
+        width: 150px;
+        cursor: pointer;
+    }
+    .team{
+        width: 75%;
+        margin: auto;
+    }
+    .team h1{
+        font-size: 50px;
+        font-family: 'Times New Roman', Times, serif;
+        font-weight: bolder;
+        text-shadow: 1px 1px 5px black ;
+
+    }
+    footer{
+        background-color: rgb(36, 35, 35);
+        color: white;
+        padding: 10%;
+        padding-bottom: 2%;
+        padding-top: 2%;
+    }
+
+
+
+
+@media screen and  (max-width:575px){
+
+  .card{
+    width: 90%;
+    border: none;
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin: auto;
+    justify-content: space-between;
+    border: linear-gradient(to right,rgb(0, 204, 255),rgb(255, 94, 0));
+}  
+}
+
+
+
+
+
+
